@@ -4,3 +4,4 @@ compatibility_date = "2026-05-09"
 
 [vars]
 APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxStlxvyXPv5zjyTK_-RBwN2T4XafVzVgK3-xQ-bdrz-1sU3bIYpXvSLtiVRUhjSkw1/exec"
+Trigger GitHub deployment
